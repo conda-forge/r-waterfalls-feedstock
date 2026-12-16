@@ -3,7 +3,7 @@
 
 package:
   name: r-waterfalls
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 190ce947829b172a7ab328738a44351e2bbb6e032676a884f0096bdc01f072d3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
